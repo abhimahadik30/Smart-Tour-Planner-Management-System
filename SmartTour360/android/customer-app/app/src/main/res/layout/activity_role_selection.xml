@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scrollViewRoleRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorScreenBackground"
+    android:fillViewport="true"
+    android:overScrollMode="never"
+    tools:context=".ui.role.RoleSelectionActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layoutRoleContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/role_screen_horizontal_margin"
+        android:paddingEnd="@dimen/role_screen_horizontal_margin"
+        android:paddingBottom="@dimen/role_bottom_padding">
+
+        <!-- 1. Header Container (Logo + Brand Name + Title + Description) -->
+        <LinearLayout
+            android:id="@+id/layoutHeaderContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/role_header_margin_top"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!-- Official SmartTour360 Vector Brand Logo -->
+            <ImageView
+                android:id="@+id/ivBrandLogo"
+                android:layout_width="@dimen/role_logo_size"
+                android:layout_height="@dimen/role_logo_size"
+                android:contentDescription="@string/cd_app_logo"
+                android:src="@drawable/ic_smarttour360_logo" />
+
+            <!-- Brand Name Title -->
+            <TextView
+                android:id="@+id/tvBrandName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/brand_name"
+                android:textAppearance="@style/TextAppearance.SmartTour360.RoleBrandTitle" />
+
+            <!-- Screen Action Title -->
+            <TextView
+                android:id="@+id/tvScreenTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/role_selection_title"
+                android:textAppearance="@style/TextAppearance.SmartTour360.RoleScreenTitle" />
+
+            <!-- Subtitle Description -->
+            <TextView
+                android:id="@+id/tvScreenDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:text="@string/role_selection_description"
+                android:textAppearance="@style/TextAppearance.SmartTour360.RoleScreenDescription" />
+        </LinearLayout>
+
+        <!-- 2. Reusable Role Cards List -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvRoleCards"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/role_cards_margin_top"
+            android:nestedScrollingEnabled="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/layoutHeaderContainer"
+            tools:itemCount="4"
+            tools:listitem="@layout/item_role" />
+
+        <!-- 3. Bottom Settings Note Row -->
+        <LinearLayout
+            android:id="@+id/layoutSettingsNote"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/role_settings_margin_top"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="6dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/rvRoleCards"
+            app:layout_constraintVertical_bias="1.0">
+
+            <!-- Small Circular Light Blue Badge with Settings Icon -->
+            <FrameLayout
+                android:id="@+id/layoutSettingsBadge"
+                android:layout_width="@dimen/role_settings_badge_size"
+                android:layout_height="@dimen/role_settings_badge_size"
+                android:background="@drawable/bg_settings_badge">
+
+                <ImageView
+                    android:id="@+id/ivSettingsIcon"
+                    android:layout_width="@dimen/role_settings_icon_size"
+                    android:layout_height="@dimen/role_settings_icon_size"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/cd_settings_icon"
+                    android:src="@drawable/ic_settings"
+                    app:tint="@color/colorSettingsBadgeIcon" />
+            </FrameLayout>
+
+            <!-- Change Role in Settings Text -->
+            <TextView
+                android:id="@+id/tvSettingsMessage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="@string/role_settings_message"
+                android:textAppearance="@style/TextAppearance.SmartTour360.RoleSettingsNote" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

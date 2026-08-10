@@ -1,0 +1,72 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="1080dp"
+    android:height="1600dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="1600">
+
+    <!-- Sky Background -->
+    <path
+        android:pathData="M 0,0 L 1080,0 L 1080,1600 L 0,1600 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="540"
+                android:startY="0"
+                android:endX="540"
+                android:endY="1600">
+                <item android:offset="0.0" android:color="#E1EEFA" />
+                <item android:offset="0.3" android:color="#9CCBE8" />
+                <item android:offset="0.6" android:color="#1A608F" />
+                <item android:offset="1.0" android:color="#0A2C46" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Distant Mountain Peaks -->
+    <path
+        android:pathData="M 0,800 L 180,480 L 360,700 L 540,380 L 720,680 L 900,450 L 1080,780 L 1080,1600 L 0,1600 Z"
+        android:fillColor="#4D7F9E" />
+    <!-- Snowcaps -->
+    <path
+        android:pathData="M 540,380 L 480,500 L 520,480 L 540,520 L 570,470 L 600,510 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M 180,480 L 130,580 L 170,560 L 190,600 L 230,560 Z"
+        android:fillColor="#EAF2F8" />
+    <path
+        android:pathData="M 900,450 L 850,560 L 890,540 L 910,580 L 950,550 Z"
+        android:fillColor="#EAF2F8" />
+
+    <!-- Turquoise Alpine Lake -->
+    <path
+        android:pathData="M 200,1050 C 350,980 650,980 880,1050 L 920,1250 C 650,1320 350,1320 160,1250 Z"
+        android:fillColor="#00A8B5" />
+
+    <!-- Pine Forest Hills -->
+    <path
+        android:pathData="M 0,950 L 250,750 L 500,1020 L 850,780 L 1080,980 L 1080,1600 L 0,1600 Z"
+        android:fillColor="#1C4B3C" />
+
+    <!-- Cliff Foreground -->
+    <path
+        android:pathData="M 100,1600 L 240,1280 L 540,1180 L 840,1280 L 980,1600 Z"
+        android:fillColor="#5A4A3B" />
+
+    <!-- Traveller Silhouette with Backpack -->
+    <path
+        android:pathData="M 525,840 C 510,840 500,855 500,875 C 500,895 510,910 525,910 C 540,910 550,895 550,875 C 550,855 540,840 525,840 Z"
+        android:fillColor="#1D2939" />
+    <!-- Backpack -->
+    <path
+        android:pathData="M 470,915 C 460,915 455,930 455,960 C 455,1010 460,1050 480,1060 L 515,1060 L 515,915 Z"
+        android:fillColor="#153654" />
+    <!-- Torso -->
+    <path
+        android:pathData="M 485,915 L 565,915 L 560,1060 L 490,1060 Z"
+        android:fillColor="#10253B" />
+    <!-- Legs -->
+    <path
+        android:pathData="M 490,1060 L 515,1240 L 485,1240 L 465,1060 Z M 535,1060 L 560,1240 L 590,1240 L 565,1060 Z"
+        android:fillColor="#3D4A3E" />
+</vector>

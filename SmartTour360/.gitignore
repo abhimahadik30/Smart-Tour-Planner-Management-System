@@ -1,0 +1,48 @@
+# General / Environment
+.env
+.env.local
+.env.*.local
+*.log
+*.tmp
+*.bak
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.workspace
+
+# OS Generated
+.DS_Store
+Thumbs.db
+
+# Node / Backend
+node_modules/
+dist/
+build/
+coverage/
+
+# Android
+.gradle/
+build/
+captures/
+.externalNativeBuild
+.cxx/
+local.properties
+*.apk
+*.aab
+*.keystore
+
+# Desktop (.NET / Java / Electron / etc.)
+bin/
+obj/
+*.user
+*.exe
+*.dll
+
+# Database Backups (Ignore actual dump files, keep folder)
+database/backup/*.sql
+database/backup/*.dump
+database/backup/*.gz
+!database/backup/.gitkeep

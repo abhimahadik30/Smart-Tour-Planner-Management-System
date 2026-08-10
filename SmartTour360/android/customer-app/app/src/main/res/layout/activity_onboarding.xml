@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layoutOnboardingRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorOnboardingBackground"
+    tools:context=".ui.onboarding.OnboardingActivity">
+
+    <!-- 1. Central ViewPager2 for Reusable Page Sliding -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPagerOnboarding"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 2. Top-Right Skip Action Button -->
+    <TextView
+        android:id="@+id/btnSkip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/onboarding_top_safe_margin"
+        android:layout_marginEnd="@dimen/onboarding_horizontal_margin"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/cd_onboarding_skip_button"
+        android:gravity="center"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        android:padding="8dp"
+        android:text="@string/onboarding_skip"
+        android:textAppearance="@style/TextAppearance.SmartTour360.OnboardingSkip"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 3. Bottom Subtle Gradient Shadow Overlay -->
+    <View
+        android:id="@+id/viewBottomGradient"
+        android:layout_width="0dp"
+        android:layout_height="180dp"
+        android:background="@drawable/bg_onboarding_gradient"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- 4. Dynamic 4-Dot Pagination Indicator Container -->
+    <LinearLayout
+        android:id="@+id/layoutPaginationIndicators"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/onboarding_indicator_bottom_margin"
+        android:contentDescription="@string/cd_onboarding_page_indicator"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/btnNext"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- 5. Large Full-Width Next / Get Started Action Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnNext"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/onboarding_button_height"
+        android:layout_marginStart="@dimen/onboarding_horizontal_margin"
+        android:layout_marginEnd="@dimen/onboarding_horizontal_margin"
+        android:layout_marginBottom="@dimen/onboarding_button_bottom_margin"
+        android:backgroundTint="@color/colorOnboardingButton"
+        android:contentDescription="@string/cd_onboarding_next_button"
+        android:stateListAnimator="@null"
+        android:text="@string/onboarding_next"
+        android:textAppearance="@style/TextAppearance.SmartTour360.OnboardingButton"
+        app:cornerRadius="@dimen/onboarding_button_corner_radius"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:rippleColor="@color/colorOnboardingButtonRipple" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

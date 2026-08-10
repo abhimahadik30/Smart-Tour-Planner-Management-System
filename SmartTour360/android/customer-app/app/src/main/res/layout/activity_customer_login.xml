@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scrollViewLoginRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorScreenBackground"
+    android:fillViewport="true"
+    android:overScrollMode="never"
+    tools:context=".ui.auth.login.LoginActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layoutLoginRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- 1. Top Hero Section with Alpine Scenery and Branding -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/layoutHeroContainer"
+            android:layout_width="0dp"
+            android:layout_height="350dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!-- Scenic Travel Background Illustration -->
+            <ImageView
+                android:id="@+id/ivHeroBackground"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:contentDescription="@string/cd_login_hero_image"
+                android:scaleType="centerCrop"
+                android:src="@drawable/bg_login_hero"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <!-- Brand Header: Logo + Brand Name + Tagline (Centered) -->
+            <LinearLayout
+                android:id="@+id/layoutBrandingHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="38dp"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <!-- Vector Logo Emblem -->
+                <ImageView
+                    android:id="@+id/ivBrandLogo"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:contentDescription="@string/cd_app_logo"
+                    android:src="@drawable/ic_smarttour360_logo" />
+
+                <!-- Brand Title -->
+                <TextView
+                    android:id="@+id/tvBrandName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="@string/brand_name"
+                    android:textAppearance="@style/TextAppearance.SmartTour360.RoleBrandTitle"
+                    android:textSize="22sp" />
+
+                <!-- Tagline -->
+                <TextView
+                    android:id="@+id/tvBrandTagline"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.02"
+                    android:text="@string/splash_tagline_plain"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:textSize="10.5sp" />
+            </LinearLayout>
+
+            <!-- Welcome Back Headline & Subtitle -->
+            <LinearLayout
+                android:id="@+id/layoutWelcomeHeader"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="130dp"
+                android:orientation="vertical"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/layoutBrandingHeader">
+
+                <TextView
+                    android:id="@+id/tvWelcomeTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/login_welcome_back"
+                    android:textAppearance="@style/TextAppearance.SmartTour360.LoginWelcome"
+                    android:textSize="24sp" />
+
+                <TextView
+                    android:id="@+id/tvWelcomeSubtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="@string/login_subtitle"
+                    android:textAppearance="@style/TextAppearance.SmartTour360.LoginSubtitle"
+                    android:textSize="14sp" />
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 2. Form Card Container (Overlapping Hero Section) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardFormContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-20dp"
+            app:cardBackgroundColor="@color/colorCardBackground"
+            app:cardCornerRadius="@dimen/login_card_corner_radius"
+            app:cardElevation="@dimen/login_card_elevation"
+            app:cardPreventCornerOverlap="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/layoutHeroContainer"
+            app:strokeColor="@color/colorBorderDefault"
+            app:strokeWidth="1dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/login_card_padding_horizontal"
+                android:paddingTop="@dimen/login_card_padding_vertical"
+                android:paddingEnd="@dimen/login_card_padding_horizontal"
+                android:paddingBottom="@dimen/login_bottom_padding">
+
+                <!-- 2.1 Mobile Number Input Container -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/layoutMobileContainer"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_login_input"
+                    android:paddingStart="10dp"
+                    android:paddingTop="8dp"
+                    android:paddingEnd="14dp"
+                    android:paddingBottom="8dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <!-- Mobile Leading Badge -->
+                    <FrameLayout
+                        android:id="@+id/layoutMobileBadge"
+                        android:layout_width="@dimen/login_input_badge_size"
+                        android:layout_height="@dimen/login_input_badge_size"
+                        android:background="@drawable/bg_login_input_badge"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <ImageView
+                            android:id="@+id/ivMobileIcon"
+                            android:layout_width="@dimen/login_input_icon_size"
+                            android:layout_height="@dimen/login_input_icon_size"
+                            android:layout_gravity="center"
+                            android:contentDescription="@string/cd_phone_icon"
+                            android:src="@drawable/ic_phone_blue" />
+                    </FrameLayout>
+
+                    <!-- Mobile Label -->
+                    <TextView
+                        android:id="@+id/tvMobileLabel"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:text="@string/login_mobile_label"
+                        android:textAppearance="@style/TextAppearance.SmartTour360.LoginInputLabel"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/layoutMobileBadge"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <!-- Mobile Input Field -->
+                    <EditText
+                        android:id="@+id/etMobileNumber"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginTop="2dp"
+                        android:autofillHints="phone"
+                        android:background="@null"
+                        android:hint="@string/login_mobile_hint"
+                        android:imeOptions="actionNext"
+                        android:inputType="phone"
+                        android:maxLength="10"
+                        android:padding="0dp"
+                        android:textColor="@color/colorTextPrimary"
+                        android:textColorHint="@color/colorTextHint"
+                        android:textSize="@dimen/login_input_text_size"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/layoutMobileBadge"
+                        app:layout_constraintTop_toBottomOf="@+id/tvMobileLabel" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- Mobile Validation Error Message -->
+                <TextView
+                    android:id="@+id/tvMobileError"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/colorError"
+                    android:textSize="12sp"
+                    android:visibility="gone"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/layoutMobileContainer"
+                    tools:text="Please enter a valid 10-digit mobile number"
+                    tools:visibility="visible" />
+
+                <!-- 2.2 Password Input Container -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/layoutPasswordContainer"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:background="@drawable/bg_login_input"
+                    android:paddingStart="10dp"
+                    android:paddingTop="8dp"
+                    android:paddingEnd="14dp"
+                    android:paddingBottom="8dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/tvMobileError">
+
+                    <!-- Password Leading Badge -->
+                    <FrameLayout
+                        android:id="@+id/layoutPasswordBadge"
+                        android:layout_width="@dimen/login_input_badge_size"
+                        android:layout_height="@dimen/login_input_badge_size"
+                        android:background="@drawable/bg_login_input_badge"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <ImageView
+                            android:id="@+id/ivPasswordIcon"
+                            android:layout_width="@dimen/login_input_icon_size"
+                            android:layout_height="@dimen/login_input_icon_size"
+                            android:layout_gravity="center"
+                            android:contentDescription="@string/cd_lock_icon"
+                            android:src="@drawable/ic_lock_blue" />
+                    </FrameLayout>
+
+                    <!-- Password Label -->
+                    <TextView
+                        android:id="@+id/tvPasswordLabel"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginEnd="8dp"
+                        android:text="@string/login_password_label"
+                        android:textAppearance="@style/TextAppearance.SmartTour360.LoginInputLabel"
+                        app:layout_constraintEnd_toStartOf="@+id/ivPasswordToggle"
+                        app:layout_constraintStart_toEndOf="@+id/layoutPasswordBadge"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <!-- Password Input Field -->
+                    <EditText
+                        android:id="@+id/etPassword"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginTop="2dp"
+                        android:layout_marginEnd="8dp"
+                        android:autofillHints="password"
+                        android:background="@null"
+                        android:hint="@string/login_password_hint"
+                        android:imeOptions="actionDone"
+                        android:inputType="textPassword"
+                        android:padding="0dp"
+                        android:textColor="@color/colorTextPrimary"
+                        android:textColorHint="@color/colorTextHint"
+                        android:textSize="@dimen/login_input_text_size"
+                        app:layout_constraintEnd_toStartOf="@+id/ivPasswordToggle"
+                        app:layout_constraintStart_toEndOf="@+id/layoutPasswordBadge"
+                        app:layout_constraintTop_toBottomOf="@+id/tvPasswordLabel" />
+
+                    <!-- Show/Hide Password Toggle Eye -->
+                    <ImageView
+                        android:id="@+id/ivPasswordToggle"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:clickable="true"
+                        android:contentDescription="@string/cd_password_toggle"
+                        android:focusable="true"
+                        android:padding="4dp"
+                        android:src="@drawable/ic_visibility_off_eye"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <!-- Password Validation Error Message -->
+                <TextView
+                    android:id="@+id/tvPasswordError"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/colorError"
+                    android:textSize="12sp"
+                    android:visibility="gone"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/layoutPasswordContainer"
+                    tools:text="Password must be at least 6 characters"
+                    tools:visibility="visible" />
+
+                <!-- 2.3 Forgot Password? Action -->
+                <TextView
+                    android:id="@+id/tvForgotPassword"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:padding="4dp"
+                    android:text="@string/login_forgot_password"
+                    android:textAppearance="@style/TextAppearance.SmartTour360.LoginForgotPassword"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/tvPasswordError" />
+
+                <!-- 2.4 Login Button & Progress Container -->
+                <FrameLayout
+                    android:id="@+id/layoutLoginBtnContainer"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/login_button_height"
+                    android:layout_marginTop="16dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/tvForgotPassword">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnLogin"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/bg_login_button"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:text="@string/login_button"
+                        android:textAppearance="@style/TextAppearance.SmartTour360.OnboardingButton"
+                        android:textSize="16sp"
+                        app:backgroundTint="@null"
+                        app:cornerRadius="@dimen/login_button_corner_radius" />
+
+                    <!-- Circular Progress Loading Spinner -->
+                    <com.google.android.material.progressindicator.CircularProgressIndicator
+                        android:id="@+id/progressLogin"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_gravity="center"
+                        android:indeterminate="true"
+                        android:visibility="gone"
+                        app:indicatorColor="@color/colorWhite"
+                        app:indicatorSize="26dp"
+                        app:trackColor="#4DFFFFFF"
+                        app:trackThickness="3dp" />
+                </FrameLayout>
+
+                <!-- 2.5 "OR" Divider -->
+                <LinearLayout
+                    android:id="@+id/layoutOrDivider"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/layoutLoginBtnContainer">
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1"
+                        android:background="@color/colorDivider" />
+
+                    <TextView
+                        android:id="@+id/tvOrText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_marginEnd="14dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:letterSpacing="0.04"
+                        android:text="@string/login_or"
+                        android:textColor="@color/colorTextSecondary"
+                        android:textSize="12sp" />
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1"
+                        android:background="@color/colorDivider" />
+                </LinearLayout>
+
+                <!-- 2.6 Login with Google Button -->
+                <LinearLayout
+                    android:id="@+id/btnGoogleLogin"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/login_social_button_height"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/bg_social_button"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/layoutOrDivider">
+
+                    <ImageView
+                        android:id="@+id/ivGoogleLogo"
+                        android:layout_width="@dimen/login_social_icon_size"
+                        android:layout_height="@dimen/login_social_icon_size"
+                        android:contentDescription="@string/cd_google_logo"
+                        android:src="@drawable/ic_google_logo" />
+
+                    <TextView
+                        android:id="@+id/tvGoogleText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:text="@string/login_google"
+                        android:textAppearance="@style/TextAppearance.SmartTour360.LoginSocialButton" />
+                </LinearLayout>
+
+                <!-- 2.7 Login as Guest Button -->
+                <LinearLayout
+                    android:id="@+id/btnGuestLogin"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/login_social_button_height"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_social_button"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/btnGoogleLogin">
+
+                    <ImageView
+                        android:id="@+id/ivGuestIcon"
+                        android:layout_width="@dimen/login_social_icon_size"
+                        android:layout_height="@dimen/login_social_icon_size"
+                        android:contentDescription="@string/cd_guest_icon"
+                        android:src="@drawable/ic_user_guest" />
+
+                    <TextView
+                        android:id="@+id/tvGuestText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:text="@string/login_guest"
+                        android:textAppearance="@style/TextAppearance.SmartTour360.LoginSocialButton" />
+                </LinearLayout>
+
+                <!-- 2.8 New here? Register Navigation Link -->
+                <TextView
+                    android:id="@+id/tvRegisterPrompt"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:padding="6dp"
+                    android:text="@string/login_new_here"
+                    android:textAppearance="@style/TextAppearance.SmartTour360.LoginRegister"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/btnGuestLogin" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

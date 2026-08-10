@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="130dp"
+    android:viewportWidth="120"
+    android:viewportHeight="130">
+
+    <!-- Soft Purple Circular Backdrop -->
+    <path
+        android:pathData="M 60,65 m -44,0 a 44,44 0 1,0 88,0 a 44,44 0 1,0 -88,0"
+        android:fillColor="#EDE9FE" />
+
+    <!-- Head & Hair -->
+    <path
+        android:pathData="M 52,32 C 52,24 58,18 66,18 C 74,18 80,24 80,32 L 78,54 C 78,60 72,64 66,64 C 60,64 54,60 54,54 Z"
+        android:fillColor="#FFDBB4" />
+    <path
+        android:pathData="M 52,30 C 52,22 58,16 66,16 C 74,16 80,22 80,30 L 78,34 C 74,28 58,28 54,34 Z"
+        android:fillColor="#2C3E50" />
+
+    <!-- Eyeglasses -->
+    <path
+        android:pathData="M 56,38 L 64,38 L 64,44 L 56,44 Z M 68,38 L 76,38 L 76,44 L 68,44 Z M 64,40 L 68,40"
+        android:strokeColor="#111111"
+        android:strokeWidth="1.5" />
+
+    <!-- Business Suit & White Shirt -->
+    <path
+        android:pathData="M 40,68 L 92,68 L 98,120 L 34,120 Z"
+        android:fillColor="#1E293B" />
+    <!-- White Collared Shirt -->
+    <path
+        android:pathData="M 58,68 L 74,68 L 70,95 L 62,95 Z"
+        android:fillColor="#FFFFFF" />
+    <!-- Dark Tie -->
+    <path
+        android:pathData="M 64,72 L 68,72 L 67,96 L 65,96 Z"
+        android:fillColor="#5B3DBB" />
+
+    <!-- Laptop Computer -->
+    <path
+        android:pathData="M 24,96 L 66,88 L 70,118 L 28,124 Z"
+        android:fillColor="#475569" />
+    <path
+        android:pathData="M 28,98 L 62,91 L 66,114 L 32,120 Z"
+        android:fillColor="#94A3B8" />
+</vector>

@@ -1,0 +1,85 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/apk/res-auto"
+    android:width="360dp"
+    android:height="180dp"
+    android:viewportWidth="360"
+    android:viewportHeight="180">
+
+    <!-- Sky Gradient -->
+    <path
+        android:pathData="M0,0 L360,0 L360,180 L0,180 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="180"
+                android:startY="0"
+                android:endX="180"
+                android:endY="180"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#38BDF8" />
+                <item android:offset="0.45" android:color="#7DD3FC" />
+                <item android:offset="0.65" android:color="#0284C7" />
+                <item android:offset="0.85" android:color="#0D9488" />
+                <item android:offset="1.0" android:color="#FDE68A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- White Clouds -->
+    <path
+        android:pathData="M 200,40 Q 240,25 280,35 Q 320,25 350,45 Z"
+        android:fillColor="#66FFFFFF" />
+
+    <!-- Turquoise Sea -->
+    <path
+        android:pathData="M0,100 Q180,95 360,100 L360,150 L0,150 Z"
+        android:fillColor="#0284C7" />
+    <path
+        android:pathData="M0,135 Q180,130 360,135 L360,180 L0,180 Z"
+        android:fillColor="#14B8A6" />
+
+    <!-- Golden Sandy Beach -->
+    <path
+        android:pathData="M0,155 Q180,148 360,155 L360,180 L0,180 Z"
+        android:fillColor="#FCD34D" />
+
+    <!-- Thatched Umbrella on Beach -->
+    <path
+        android:pathData="M240,85 Q270,70 300,85 L290,105 Q270,95 250,105 Z"
+        android:fillColor="#A16207" />
+    <path
+        android:pathData="M268,95 L268,165 L272,165 L272,95 Z"
+        android:fillColor="#78350F" />
+
+    <!-- Beach Lounge Chair -->
+    <path
+        android:pathData="M220,155 L245,150 L255,165 L225,165 Z"
+        android:fillColor="#854D0E" />
+
+    <!-- Tropical Palm Tree Fronds -->
+    <path
+        android:pathData="M360,0 Q300,20 280,60 Q320,40 360,35 Z"
+        android:fillColor="#15803D" />
+    <path
+        android:pathData="M360,15 Q290,40 270,80 Q310,60 360,50 Z"
+        android:fillColor="#16A34A" />
+    <path
+        android:pathData="M360,0 Q320,50 310,100 Q340,70 360,65 Z"
+        android:fillColor="#15803D" />
+
+    <!-- Dark Gradient Left Overlay for Text Legibility -->
+    <path
+        android:pathData="M0,0 L240,0 L180,180 L0,180 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="90"
+                android:endX="220"
+                android:endY="90"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#B30F172A" />
+                <item android:offset="0.6" android:color="#660F172A" />
+                <item android:offset="1.0" android:color="#000F172A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

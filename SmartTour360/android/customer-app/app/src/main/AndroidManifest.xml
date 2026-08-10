@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Network permissions for upcoming REST API connectivity -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_splash_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_splash_icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartTour360">
+
+        <!-- 1. Launch Splash Screen Activity -->
+        <activity
+            android:name=".ui.splash.SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.SmartTour360.Starting">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2. Onboarding Walkthrough Flow -->
+        <activity
+            android:name=".ui.onboarding.OnboardingActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.SmartTour360.Onboarding" />
+
+        <!-- 3. Role Selection Gateway -->
+        <activity
+            android:name=".ui.role.RoleSelectionActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.SmartTour360.Onboarding" />
+
+        <!-- 4. Customer Login Screen -->
+        <activity
+            android:name=".ui.auth.login.LoginActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.SmartTour360.Onboarding"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 5. Customer Registration Screen -->
+        <activity
+            android:name=".ui.auth.register.CustomerRegisterActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.SmartTour360.Onboarding"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 6. Customer Home Dashboard -->
+        <activity
+            android:name=".ui.home.CustomerHomeActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.SmartTour360.Onboarding" />
+
+    </application>
+
+</manifest>

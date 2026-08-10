@@ -1,0 +1,54 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="130dp"
+    android:viewportWidth="120"
+    android:viewportHeight="130">
+
+    <!-- Soft Orange Circular Backdrop -->
+    <path
+        android:pathData="M 60,65 m -44,0 a 44,44 0 1,0 88,0 a 44,44 0 1,0 -88,0"
+        android:fillColor="#FFE8D2" />
+
+    <!-- Guide Hat -->
+    <path
+        android:pathData="M 44,28 C 44,20 54,16 66,16 C 78,16 86,20 86,28 Z"
+        android:fillColor="#C6894B" />
+    <path
+        android:pathData="M 34,28 C 34,28 52,26 66,26 C 80,26 96,28 96,28 C 100,29 98,32 94,32 C 80,33 66,33 50,33 C 38,33 30,30 34,28 Z"
+        android:fillColor="#A06935" />
+
+    <!-- Face & Beard -->
+    <path
+        android:pathData="M 52,32 L 78,32 L 76,54 C 76,62 70,66 65,66 C 60,66 54,62 54,54 Z"
+        android:fillColor="#FFDBB4" />
+    <path
+        android:pathData="M 54,52 C 56,60 62,64 65,64 C 68,64 74,60 76,52 L 76,56 C 74,64 68,68 65,68 C 62,68 56,64 54,56 Z"
+        android:fillColor="#3E2723" />
+
+    <!-- Green Safari/Guide Shirt -->
+    <path
+        android:pathData="M 42,68 L 88,68 L 94,120 L 36,120 Z"
+        android:fillColor="#2E7D32" />
+
+    <!-- Lanyard & ID Badge -->
+    <path
+        android:pathData="M 56,68 L 64,96 L 72,68"
+        android:strokeColor="#1455B8"
+        android:strokeWidth="2" />
+    <path
+        android:pathData="M 58,94 L 70,94 L 70,110 L 58,110 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M 60,98 L 68,98"
+        android:strokeColor="#1455B8"
+        android:strokeWidth="1.5" />
+
+    <!-- Guide Orange Flag in Hand -->
+    <path
+        android:pathData="M 28,60 L 36,115"
+        android:strokeColor="#5D4037"
+        android:strokeWidth="2.5" />
+    <path
+        android:pathData="M 28,60 L 12,68 L 26,76 Z"
+        android:fillColor="#F57C00" />
+</vector>

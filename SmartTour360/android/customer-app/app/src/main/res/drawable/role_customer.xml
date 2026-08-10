@@ -1,0 +1,57 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="130dp"
+    android:viewportWidth="120"
+    android:viewportHeight="130">
+
+    <!-- Soft Blue Circular Backdrop -->
+    <path
+        android:pathData="M 60,65 m -44,0 a 44,44 0 1,0 88,0 a 44,44 0 1,0 -88,0"
+        android:fillColor="#DCEBFE" />
+
+    <!-- Hat Brim & Crown -->
+    <path
+        android:pathData="M 40,32 C 40,24 50,20 62,20 C 74,20 84,24 84,32 Z"
+        android:fillColor="#D8A064" />
+    <path
+        android:pathData="M 32,32 C 32,32 50,30 62,30 C 74,30 92,32 92,32 C 96,33 94,36 90,36 C 76,37 62,37 48,37 C 36,37 28,34 32,32 Z"
+        android:fillColor="#C6894B" />
+
+    <!-- Face & Neck -->
+    <path
+        android:pathData="M 50,36 L 74,36 L 72,56 C 72,62 66,66 62,66 C 58,66 52,62 52,56 Z"
+        android:fillColor="#FFDBB4" />
+
+    <!-- Brown Hair -->
+    <path
+        android:pathData="M 46,36 C 44,44 42,56 42,66 C 42,72 48,74 50,70 C 50,56 52,44 54,38 Z"
+        android:fillColor="#5D3A1A" />
+    <path
+        android:pathData="M 70,38 C 72,46 76,58 76,68 C 76,72 72,74 68,70 C 70,58 70,44 68,36 Z"
+        android:fillColor="#5D3A1A" />
+
+    <!-- Blue Denim Jacket & Backpack Straps -->
+    <path
+        android:pathData="M 40,68 L 84,68 L 92,120 L 32,120 Z"
+        android:fillColor="#4F86B6" />
+    <!-- White Inner Shirt -->
+    <path
+        android:pathData="M 56,68 L 68,68 L 66,95 L 58,95 Z"
+        android:fillColor="#FFFFFF" />
+    <!-- Backpack Straps -->
+    <path
+        android:pathData="M 44,72 L 48,115 L 54,115 L 50,72 Z"
+        android:fillColor="#34495E" />
+    <path
+        android:pathData="M 80,72 L 76,115 L 70,115 L 74,72 Z"
+        android:fillColor="#34495E" />
+
+    <!-- Travel Map in Hand -->
+    <path
+        android:pathData="M 28,95 L 56,88 L 62,118 L 34,125 Z"
+        android:fillColor="#FFF9C4" />
+    <path
+        android:pathData="M 38,98 L 52,94 L 56,112 L 42,116 Z"
+        android:strokeColor="#1455B8"
+        android:strokeWidth="1.5" />
+</vector>

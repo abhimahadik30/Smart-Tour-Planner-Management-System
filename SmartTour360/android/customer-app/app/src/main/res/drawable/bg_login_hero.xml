@@ -1,0 +1,130 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/apk/res-auto"
+    android:width="420dp"
+    android:height="360dp"
+    android:viewportWidth="420"
+    android:viewportHeight="360">
+
+    <!-- 1. Sky Gradient Background -->
+    <path
+        android:pathData="M 0,0 L 420,0 L 420,360 L 0,360 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="210"
+                android:startY="0"
+                android:endX="210"
+                android:endY="260"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#E0F2FE" />
+                <item android:offset="0.5" android:color="#F0F9FF" />
+                <item android:offset="1.0" android:color="#FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 2. Soft Cloud Whisps -->
+    <path
+        android:pathData="M 40,80 Q 80,60 140,75 Q 180,60 220,80 Z"
+        android:fillColor="#33FFFFFF" />
+    <path
+        android:pathData="M 240,60 Q 280,45 340,55 Q 380,45 410,60 Z"
+        android:fillColor="#33FFFFFF" />
+
+    <!-- 3. Distant Snow Peaks (Lowered for complete text clarity) -->
+    <path
+        android:pathData="M 110,270 L 190,185 L 270,270 Z"
+        android:fillColor="#BAC7D5" />
+    <path
+        android:pathData="M 190,185 L 178,208 L 190,214 L 202,208 Z"
+        android:fillColor="#FFFFFF" />
+
+    <path
+        android:pathData="M -10,280 L 70,200 L 150,280 Z"
+        android:fillColor="#9FB3C8" />
+    <path
+        android:pathData="M 70,200 L 60,218 L 70,224 L 80,218 Z"
+        android:fillColor="#FFFFFF" />
+
+    <path
+        android:pathData="M 210,280 L 290,195 L 370,280 Z"
+        android:fillColor="#829AB1" />
+    <path
+        android:pathData="M 290,195 L 280,213 L 290,219 L 300,213 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- 4. Green Mountain Slopes -->
+    <path
+        android:pathData="M -30,310 Q 50,230 150,270 L 180,310 Z"
+        android:fillColor="#3E6B5C" />
+    <path
+        android:pathData="M 130,310 Q 230,220 340,280 L 420,310 Z"
+        android:fillColor="#2D5547" />
+
+    <!-- 5. Turquoise Alpine Lake -->
+    <path
+        android:pathData="M 0,290 C 120,280 240,280 420,290 L 420,360 C 260,360 140,360 0,360 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="210"
+                android:startY="280"
+                android:endX="210"
+                android:endY="360"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#0EA5E9" />
+                <item android:offset="0.5" android:color="#0284C7" />
+                <item android:offset="1.0" android:color="#0369A1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 6. Foreground Female Traveler Positioned on Right Margin -->
+    <!-- Hat Brim & Crown -->
+    <path
+        android:pathData="M 330,175 C 330,163 345,157 362,157 C 378,157 392,163 392,175 Z"
+        android:fillColor="#D8A064" />
+    <path
+        android:pathData="M 318,175 C 318,175 342,171 362,171 C 382,171 406,175 406,175 C 410,177 408,181 402,181 C 384,183 362,183 342,183 C 324,183 314,178 318,175 Z"
+        android:fillColor="#C6894B" />
+
+    <!-- Face & Smiling Profile -->
+    <path
+        android:pathData="M 344,179 L 378,179 L 374,211 C 374,219 366,225 360,225 C 354,225 346,219 346,211 Z"
+        android:fillColor="#FFDBB4" />
+
+    <!-- Brown Flowing Hair -->
+    <path
+        android:pathData="M 336,179 C 334,191 332,210 332,225 C 332,235 340,237 344,231 C 344,211 346,193 350,183 Z"
+        android:fillColor="#5D3A1A" />
+    <path
+        android:pathData="M 372,181 C 376,193 382,211 382,227 C 382,233 376,235 370,229 C 374,211 374,191 370,179 Z"
+        android:fillColor="#5D3A1A" />
+
+    <!-- Denim Jacket & Backpack -->
+    <path
+        android:pathData="M 326,227 L 394,227 L 410,340 L 310,340 Z"
+        android:fillColor="#4F86B6" />
+    <!-- White Inner Top -->
+    <path
+        android:pathData="M 350,227 L 370,227 L 366,267 L 354,267 Z"
+        android:fillColor="#FFFFFF" />
+    <!-- Backpack -->
+    <path
+        android:pathData="M 385,230 C 405,235 415,260 410,300 L 395,300 Z"
+        android:fillColor="#8D5B34" />
+    <!-- Backpack Strap -->
+    <path
+        android:pathData="M 335,233 L 340,295 L 348,295 L 342,233 Z"
+        android:fillColor="#34495E" />
+    <path
+        android:pathData="M 380,233 L 374,295 L 366,295 L 372,233 Z"
+        android:fillColor="#34495E" />
+
+    <!-- Travel Map in Hands -->
+    <path
+        android:pathData="M 300,263 L 346,251 L 356,301 L 310,313 Z"
+        android:fillColor="#FFF9C4" />
+    <path
+        android:pathData="M 316,267 L 338,261 L 344,289 L 322,295 Z"
+        android:strokeColor="#1455B8"
+        android:strokeWidth="1.5" />
+</vector>

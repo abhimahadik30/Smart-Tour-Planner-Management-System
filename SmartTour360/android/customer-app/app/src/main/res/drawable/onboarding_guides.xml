@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="1080dp"
+    android:height="1600dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="1600">
+
+    <!-- Sky Background -->
+    <path
+        android:pathData="M 0,0 L 1080,0 L 1080,1600 L 0,1600 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="540"
+                android:startY="0"
+                android:endX="540"
+                android:endY="1600">
+                <item android:offset="0.0" android:color="#FDF2E9" />
+                <item android:offset="0.4" android:color="#FAD7A0" />
+                <item android:offset="0.7" android:color="#E59866" />
+                <item android:offset="1.0" android:color="#0A347A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Historic Monument / Castle / Temple Silhouettes -->
+    <path
+        android:pathData="M 150,900 L 250,700 L 350,900 L 350,1100 L 150,1100 Z"
+        android:fillColor="#5D6D7E" />
+    <path
+        android:pathData="M 450,850 L 550,600 L 650,850 L 650,1150 L 450,1150 Z"
+        android:fillColor="#34495E" />
+    <path
+        android:pathData="M 750,920 L 850,740 L 950,920 L 950,1120 L 750,1120 Z"
+        android:fillColor="#5D6D7E" />
+
+    <!-- Guide Badge Emblem -->
+    <path
+        android:pathData="M 540,650 C 470,650 420,700 420,770 C 420,860 540,960 540,960 C 540,960 660,860 660,770 C 660,700 610,650 540,650 Z"
+        android:fillColor="#1455B8" />
+    <!-- White Star in Badge -->
+    <path
+        android:pathData="M 540,710 L 553,745 L 590,745 L 560,767 L 571,802 L 540,780 L 509,802 L 520,767 L 490,745 L 527,745 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Ground Foreground -->
+    <path
+        android:pathData="M 0,1150 L 1080,1150 L 1080,1600 L 0,1600 Z"
+        android:fillColor="#212F3D" />
+</vector>

@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Circle Base -->
+    <path
+        android:pathData="M 48,48 m -38,0 a 38,38 0 1,0 76,0 a 38,38 0 1,0 -76,0"
+        android:fillColor="#086FAE" />
+
+    <!-- Distant Mountain -->
+    <path
+        android:pathData="M 18,62 L 35,38 L 49,57 L 62,43 L 78,62 Z"
+        android:fillColor="#008C95" />
+
+    <!-- Foreground Mountain -->
+    <path
+        android:pathData="M 38,62 L 54,45 L 70,62 Z"
+        android:fillColor="#F5A623" />
+
+    <!-- Outer Ring -->
+    <path
+        android:pathData="M 48,10 C 27.01,10 10,27.01 10,48 C 10,68.99 27.01,86 48,86 C 68.99,86 86,68.99 86,48 C 86,27.01 68.99,10 48,10 Z M 48,82 C 29.22,82 14,66.78 14,48 C 14,29.22 29.22,14 48,14 C 66.78,14 82,29.22 82,48 C 82,66.78 66.78,82 48,82 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Center Pin -->
+    <path
+        android:pathData="M 48,25 C 43.58,25 40,28.58 40,33 C 40,39 48,47 48,47 C 48,47 56,39 56,33 C 56,28.58 52.42,25 48,25 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M 48,33 m -2.5,0 a 2.5,2.5 0 1,0 5,0 a 2.5,2.5 0 1,0 -5,0"
+        android:fillColor="#086FAE" />
+
+    <!-- Plane Icon -->
+    <path
+        android:pathData="M 78,18 L 76,20 L 78,21 L 81,19 L 86,19 L 83,17 L 86,13 L 84,13 L 80,15 L 75,14 L 77,17 Z"
+        android:fillColor="#FFFFFF" />
+</vector>

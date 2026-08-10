@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Color Palette -->
+    <color name="colorPrimaryDark">#0A347A</color>
+    <color name="colorPrimary">#1455B8</color>
+    <color name="colorSecondaryBlue">#2F7DE1</color>
+    <color name="colorLightBlue">#E8F2FF</color>
+    <color name="colorTravelTeal">#008C95</color>
+    <color name="colorAccentOrange">#F5A623</color>
+    <color name="colorWhite">#FFFFFF</color>
+
+    <!-- General Text & Background Colors -->
+    <color name="colorTextPrimary">#172033</color>
+    <color name="colorTextSecondary">#64748B</color>
+    <color name="colorTextHint">#94A3B8</color>
+    <color name="colorScreenBackground">#FFFFFF</color>
+    <color name="colorCardBackground">#FFFFFF</color>
+    <color name="colorBorderDefault">#E5EAF0</color>
+    <color name="colorDivider">#E5EAF0</color>
+
+    <!-- Feedback & Status Colors -->
+    <color name="colorSuccess">#16A34A</color>
+    <color name="colorError">#DC2626</color>
+
+    <!-- Input Field Styles -->
+    <color name="colorInputBackground">#F8FAFC</color>
+    <color name="colorInputBorder">#E2E8F0</color>
+    <color name="colorInputBorderFocused">#1455B8</color>
+    <color name="colorInputBadgeBg">#EBF3FF</color>
+    <color name="colorInputBadgeIcon">#1455B8</color>
+    <color name="colorPasswordToggle">#64748B</color>
+
+    <!-- Social / Secondary Buttons -->
+    <color name="colorSocialButtonBg">#FFFFFF</color>
+    <color name="colorSocialButtonBorder">#E2E8F0</color>
+    <color name="colorSocialButtonText">#1E293B</color>
+
+    <!-- Onboarding Palette -->
+    <color name="colorOnboardingBackground">#FFFFFF</color>
+    <color name="colorOnboardingTitle">#0A347A</color>
+    <color name="colorOnboardingDescription">#475467</color>
+    <color name="colorOnboardingSkip">#1455B8</color>
+    <color name="colorOnboardingButton">#1455B8</color>
+    <color name="colorOnboardingButtonRipple">#2F7DE1</color>
+    <color name="colorPaginationActive">#1455B8</color>
+    <color name="colorPaginationInactive">#B3FFFFFF</color>
+    <color name="colorPaginationInactiveStroke">#66000000</color>
+
+    <!-- Role Palette: Customer (Blue) -->
+    <color name="colorRoleCustomer">#1455B8</color>
+    <color name="colorRoleCustomerLight">#EFF6FF</color>
+    <color name="colorRoleCustomerBorder">#9CC5FF</color>
+
+    <!-- Role Palette: Driver (Green) -->
+    <color name="colorRoleDriver">#159A73</color>
+    <color name="colorRoleDriverLight">#EFFAF6</color>
+    <color name="colorRoleDriverBorder">#A8DEC9</color>
+
+    <!-- Role Palette: Tour Guide (Orange) -->
+    <color name="colorRoleGuide">#F57C00</color>
+    <color name="colorRoleGuideLight">#FFF7ED</color>
+    <color name="colorRoleGuideBorder">#FFD3A3</color>
+
+    <!-- Role Palette: Admin (Purple) -->
+    <color name="colorRoleAdmin">#5B3DBB</color>
+    <color name="colorRoleAdminLight">#F5F3FF</color>
+    <color name="colorRoleAdminBorder">#C9BEFF</color>
+
+    <!-- Settings Badge & Highlights -->
+    <color name="colorSettingsBadgeBg">#EBF3FF</color>
+    <color name="colorSettingsBadgeIcon">#1455B8</color>
+
+    <!-- Theme & Surface Colors -->
+    <color name="colorBackgroundDark">#031728</color>
+    <color name="colorSurface">#063B63</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnSurface">#FFFFFF</color>
+
+    <!-- Splash Specific Gradient Overlay Colors -->
+    <color name="colorSplashOverlayTop">#B3041F35</color>
+    <color name="colorSplashOverlayCenter">#20063B63</color>
+    <color name="colorSplashOverlayBottom">#D9031728</color>
+
+    <!-- Indicator Colors -->
+    <color name="colorLoadingText">#EAF4FC</color>
+    <color name="colorProgressTrack">#33FFFFFF</color>
+    <color name="colorProgressIndicator">#FFFFFF</color>
+</resources>

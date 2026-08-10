@@ -1,0 +1,62 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="1080dp"
+    android:height="2400dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="2400">
+
+    <!-- Sky Gradient Background -->
+    <path
+        android:pathData="M 0,0 L 1080,0 L 1080,2400 L 0,2400 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="540"
+                android:startY="0"
+                android:endX="540"
+                android:endY="2400">
+                <item android:offset="0.0" android:color="#0B558C" />
+                <item android:offset="0.3" android:color="#1A7FB8" />
+                <item android:offset="0.55" android:color="#77B9DE" />
+                <item android:offset="0.75" android:color="#0A3C63" />
+                <item android:offset="1.0" android:color="#031728" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Distant Majestic Snowy Alpine Peaks -->
+    <path
+        android:pathData="M 0,1400 L 180,1050 L 380,1320 L 540,920 L 720,1280 L 920,1000 L 1080,1350 L 1080,2400 L 0,2400 Z"
+        android:fillColor="#3A6B88" />
+    <path
+        android:pathData="M 540,920 L 480,1060 L 520,1040 L 540,1080 L 570,1030 L 610,1070 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M 180,1050 L 130,1160 L 170,1140 L 190,1180 L 230,1140 Z"
+        android:fillColor="#EAF2F8" />
+    <path
+        android:pathData="M 920,1000 L 860,1120 L 910,1100 L 930,1150 L 970,1110 Z"
+        android:fillColor="#EAF2F8" />
+
+    <!-- Midground Pine Hills -->
+    <path
+        android:pathData="M 0,1550 L 220,1350 L 500,1620 L 820,1380 L 1080,1600 L 1080,2400 L 0,2400 Z"
+        android:fillColor="#174A3D" />
+
+    <!-- Foreground Highway & Forest Slopes -->
+    <path
+        android:pathData="M 0,1750 L 320,1580 L 740,1850 L 1080,1680 L 1080,2400 L 0,2400 Z"
+        android:fillColor="#0D2E26" />
+
+    <!-- Curving Mountain Road Surface -->
+    <path
+        android:pathData="M 280,2400 L 440,1800 L 560,1780 L 720,1800 L 920,2400 Z"
+        android:fillColor="#2C343B" />
+
+    <!-- Highway Yellow Center Line Marking -->
+    <path
+        android:pathData="M 580,2400 L 590,2150 L 570,1950 L 555,1800"
+        android:strokeColor="#F5A623"
+        android:strokeWidth="12"
+        android:strokeLineCap="round" />
+</vector>

@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="1080dp"
+    android:height="1600dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="1600">
+
+    <!-- Sky Background -->
+    <path
+        android:pathData="M 0,0 L 1080,0 L 1080,1600 L 0,1600 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="540"
+                android:startY="0"
+                android:endX="540"
+                android:endY="1600">
+                <item android:offset="0.0" android:color="#E8F4F8" />
+                <item android:offset="0.4" android:color="#B2DFDB" />
+                <item android:offset="0.7" android:color="#008C95" />
+                <item android:offset="1.0" android:color="#063B63" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Map Blueprint Surface / Horizon -->
+    <path
+        android:pathData="M 120,600 L 960,600 L 900,1350 L 180,1350 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M 140,620 L 940,620 L 880,1330 L 200,1330 Z"
+        android:fillColor="#F0F9FF" />
+
+    <!-- Map Route Paths & Waypoints -->
+    <path
+        android:pathData="M 280,1150 C 350,900 500,1050 620,800 C 700,680 800,750 820,700"
+        android:strokeColor="#1455B8"
+        android:strokeWidth="10"
+        android:strokeLineCap="round" />
+
+    <!-- Waypoint Pins -->
+    <!-- Pin 1 -->
+    <path
+        android:pathData="M 280,1120 C 265,1120 250,1135 250,1150 C 250,1175 280,1210 280,1210 C 280,1210 310,1175 310,1150 C 310,1135 295,1120 280,1120 Z"
+        android:fillColor="#F5A623" />
+    <!-- Pin 2 -->
+    <path
+        android:pathData="M 620,770 C 605,770 590,785 590,800 C 590,825 620,860 620,860 C 620,860 650,825 650,800 C 650,785 635,770 620,770 Z"
+        android:fillColor="#008C95" />
+    <!-- Pin 3 (Destination) -->
+    <path
+        android:pathData="M 820,670 C 805,670 790,685 790,700 C 790,725 820,760 820,760 C 820,760 850,725 850,700 C 850,685 835,670 820,670 Z"
+        android:fillColor="#1455B8" />
+
+    <!-- Compass Rose -->
+    <path
+        android:pathData="M 320,750 L 335,710 L 350,750 L 390,765 L 350,780 L 335,820 L 320,780 L 280,765 Z"
+        android:fillColor="#0A347A" />
+</vector>

@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="180dp"
+    android:viewportWidth="140"
+    android:viewportHeight="180">
+    <path
+        android:pathData="M0,0 L140,0 L140,180 L0,180 Z"
+        android:fillColor="#0284C7" />
+    <path
+        android:pathData="M0,100 L140,90 L140,180 L0,180 Z"
+        android:fillColor="#FDE047" />
+    <path
+        android:pathData="M0,80 Q70,70 140,80 L140,130 L0,130 Z"
+        android:fillColor="#0EA5E9" />
+    <!-- Palm tree -->
+    <path
+        android:pathData="M15,140 Q30,70 20,40"
+        android:strokeColor="#78350F"
+        android:strokeWidth="4" />
+    <path
+        android:pathData="M20,40 Q40,30 50,50 M20,40 Q45,45 40,65 M20,40 Q5,25 0,35"
+        android:strokeColor="#16A34A"
+        android:strokeWidth="3" />
+</vector>

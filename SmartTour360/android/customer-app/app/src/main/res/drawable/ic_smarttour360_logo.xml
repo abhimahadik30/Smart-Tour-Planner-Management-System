@@ -1,0 +1,60 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Inner Circle Background (Sky) -->
+    <path
+        android:pathData="M 60,60 m -48,0 a 48,48 0 1,0 96,0 a 48,48 0 1,0 -96,0"
+        android:fillColor="#086FAE" />
+
+    <!-- Distant Left Blue Mountains -->
+    <path
+        android:pathData="M 22,78 L 44,48 L 62,72 L 78,54 L 98,78 Z"
+        android:fillColor="#008C95" />
+
+    <!-- Left Mountain Snow Cap -->
+    <path
+        android:pathData="M 44,48 L 37,58 L 43,56 L 47,60 L 51,57 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Right Foreground Golden / Orange Mountains -->
+    <path
+        android:pathData="M 48,78 L 68,56 L 88,78 L 98,78 L 96,84 L 24,84 Z"
+        android:fillColor="#F5A623" />
+
+    <!-- Lake / Road Waves at the Base -->
+    <path
+        android:pathData="M 24,80 C 35,76 45,84 60,80 C 75,76 85,84 96,80 L 96,88 C 85,92 75,84 60,88 C 45,92 35,84 24,88 Z"
+        android:fillColor="#063B63" />
+    <path
+        android:pathData="M 28,88 C 40,84 50,92 60,88 C 70,84 80,92 92,88 L 90,94 C 80,98 70,92 60,94 C 50,96 40,90 28,94 Z"
+        android:fillColor="#042744" />
+
+    <!-- Outer Circular White Ring Border -->
+    <path
+        android:pathData="M 60,12 C 33.49,12 12,33.49 12,60 C 12,86.51 33.49,108 60,108 C 86.51,108 108,86.51 108,60 C 108,33.49 86.51,12 60,12 Z M 60,103 C 36.25,103 17,83.75 17,60 C 17,36.25 36.25,17 60,17 C 83.75,17 103,36.25 103,60 C 103,83.75 83.75,103 60,103 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Map Pin Symbol in the Center -->
+    <path
+        android:pathData="M 60,32 C 54.48,32 50,36.48 50,42 C 50,49.5 60,59 60,59 C 60,59 70,49.5 70,42 C 70,36.48 65.52,32 60,32 Z"
+        android:fillColor="#FFFFFF" />
+    <!-- Pin Center Hole -->
+    <path
+        android:pathData="M 60,42 m -3.5,0 a 3.5,3.5 0 1,0 7,0 a 3.5,3.5 0 1,0 -7,0"
+        android:fillColor="#086FAE" />
+
+    <!-- Airplane Flight Trail -->
+    <path
+        android:pathData="M 84,36 C 88,32 93,27 98,22"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+
+    <!-- Airplane Icon (Flying Out to Upper Right) -->
+    <path
+        android:pathData="M 98,22 L 95,25 L 98,26 L 102,24 L 108,24 L 104,21 L 108,16 L 105,16 L 100,19 L 94,18 L 96,21 Z"
+        android:fillColor="#FFFFFF" />
+</vector>

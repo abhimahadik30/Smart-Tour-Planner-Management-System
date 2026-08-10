@@ -1,0 +1,45 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base Application Theme -->
+    <style name="Theme.SmartTour360" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand colors -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <!-- Secondary brand colors -->
+        <item name="colorSecondary">@color/colorTravelTeal</item>
+        <item name="colorSecondaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnSecondary">@color/colorWhite</item>
+        <!-- Status bar and navigation bar color -->
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="android:navigationBarColor">@color/colorBackgroundDark</item>
+    </style>
+
+    <!-- Branded Immersive Splash Screen Theme -->
+    <style name="Theme.SmartTour360.Splash" parent="Theme.SmartTour360">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Onboarding Theme with Light Background and Dark Status Bar Icons -->
+    <style name="Theme.SmartTour360.Onboarding" parent="Theme.SmartTour360">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="android:statusBarColor">@color/colorWhite</item>
+        <item name="android:navigationBarColor">@color/colorWhite</item>
+    </style>
+
+    <!-- AndroidX Core SplashScreen API Theme (Android 5.0 to 11 fallback & baseline) -->
+    <style name="Theme.SmartTour360.Starting" parent="Theme.SplashScreen">
+        <!-- Background color of the system splash screen window -->
+        <item name="windowSplashScreenBackground">@color/colorPrimaryDark</item>
+        <!-- Center icon displayed during cold start -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_icon</item>
+        <!-- Theme to switch to once SplashActivity is ready -->
+        <item name="postSplashScreenTheme">@style/Theme.SmartTour360.Splash</item>
+    </style>
+</resources>

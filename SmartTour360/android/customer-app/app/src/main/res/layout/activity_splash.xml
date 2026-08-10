@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layoutRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackgroundDark"
+    tools:context=".ui.splash.SplashActivity">
+
+    <!-- 1. Full-Screen Scenic Background Image -->
+    <ImageView
+        android:id="@+id/ivSplashBackground"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/cd_splash_background"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop"
+        android:src="@drawable/splash_background"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 2. Dark-to-Translucent Readability Gradient Overlay -->
+    <View
+        android:id="@+id/viewSplashOverlay"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/splash_overlay"
+        android:importantForAccessibility="no"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 3. Upper-Center Branding Container -->
+    <LinearLayout
+        android:id="@+id/layoutBrandingContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/splash_content_margin_horizontal"
+        android:layout_marginEnd="@dimen/splash_content_margin_horizontal"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@+id/layoutLoadingContainer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.22">
+
+        <!-- SmartTour360 Brand Vector Logo -->
+        <ImageView
+            android:id="@+id/ivBrandLogo"
+            android:layout_width="@dimen/splash_logo_size"
+            android:layout_height="@dimen/splash_logo_size"
+            android:layout_marginBottom="@dimen/splash_logo_margin_bottom"
+            android:contentDescription="@string/cd_app_logo"
+            android:src="@drawable/ic_smarttour360_logo" />
+
+        <!-- Brand Name Title -->
+        <TextView
+            android:id="@+id/tvBrandName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/brand_name"
+            android:textAppearance="@style/TextAppearance.SmartTour360.BrandTitle" />
+
+        <!-- Primary Core Tagline with Accent Bullets -->
+        <TextView
+            android:id="@+id/tvTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/splash_tagline_margin_top"
+            android:gravity="center"
+            android:text="@string/splash_tagline"
+            android:textAppearance="@style/TextAppearance.SmartTour360.Tagline" />
+
+        <!-- Secondary Vision Tagline -->
+        <TextView
+            android:id="@+id/tvSecondaryTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/splash_secondary_tagline_margin_top"
+            android:gravity="center"
+            android:text="@string/splash_secondary_tagline"
+            android:textAppearance="@style/TextAppearance.SmartTour360.SecondaryTagline" />
+    </LinearLayout>
+
+    <!-- 4. Bottom Loading & Progress Container -->
+    <LinearLayout
+        android:id="@+id/layoutLoadingContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/splash_bottom_container_margin_bottom"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!-- Modern Material Circular Progress Spinner -->
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/progressLoadingIndicator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            app:indicatorColor="@color/colorProgressIndicator"
+            app:indicatorSize="@dimen/splash_progress_size"
+            app:trackColor="@color/colorProgressTrack"
+            app:trackThickness="@dimen/splash_progress_track_thickness" />
+
+        <!-- Loading Message Indicator -->
+        <TextView
+            android:id="@+id/tvLoadingMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/splash_loading_margin_top"
+            android:gravity="center"
+            android:text="@string/splash_loading_message"
+            android:textAppearance="@style/TextAppearance.SmartTour360.Loading" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application Identity -->
+    <string name="app_name">SmartTour360</string>
+    <string name="brand_name">SmartTour360</string>
+
+    <!-- Splash Screen Copy -->
+    <string name="splash_tagline">Plan <font color="#F5A623">&#8226;</font> Explore <font color="#F5A623">&#8226;</font> Manage <font color="#F5A623">&#8226;</font> Experience</string>
+    <string name="splash_tagline_plain">Plan \u2022 Explore \u2022 Manage \u2022 Experience</string>
+    <string name="splash_secondary_tagline">One Platform. Four Powerful Apps.</string>
+    <string name="splash_loading_message">Getting everything ready for you\u2026</string>
+
+    <!-- Onboarding Flow Screens -->
+    <string name="onboarding_discover_title">Discover\nAmazing Places</string>
+    <string name="onboarding_discover_description">Explore trending destinations\nand hidden gems.</string>
+    <string name="onboarding_plan_title">Plan Your\nPerfect Trip</string>
+    <string name="onboarding_plan_description">Create personalized itineraries\nand travel your way.</string>
+    <string name="onboarding_guides_title">Explore\nExpert Guides</string>
+    <string name="onboarding_guides_description">Travel with trusted guides\nand local experiences.</string>
+    <string name="onboarding_manage_title">Manage\nEverything Easily</string>
+    <string name="onboarding_manage_description">Bookings, itineraries and trips\nall in one place.</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+
+    <!-- Role Selection Screen -->
+    <string name="role_selection_title">Choose Your Role</string>
+    <string name="role_selection_description">Select how you want to continue with <font color="#1455B8"><b>SmartTour360</b></font></string>
+    <string name="role_selection_description_plain">Select how you want to continue with SmartTour360</string>
+
+    <string name="role_customer_title">Customer</string>
+    <string name="role_customer_description">Explore destinations, book tours and manage your trips.</string>
+    <string name="role_driver_title">Driver</string>
+    <string name="role_driver_description">Manage trips, navigate routes and track in real time.</string>
+    <string name="role_guide_title">Tour Guide</string>
+    <string name="role_guide_description">Manage tours, assist travelers and deliver amazing experiences.</string>
+    <string name="role_admin_title">Admin</string>
+    <string name="role_admin_description">Monitor operations, manage users, tours, bookings and analytics.</string>
+    <string name="role_settings_message">You can change your role anytime in <font color="#1455B8"><b>Settings</b></font></string>
+    <string name="role_settings_message_plain">You can change your role anytime in Settings</string>
+
+    <!-- Customer Login Screen -->
+    <string name="login_welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Login to continue exploring\namazing destinations.</string>
+    <string name="login_mobile_label">Mobile Number</string>
+    <string name="login_mobile_hint">Enter your mobile number</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_password_hint">Enter your password</string>
+    <string name="login_forgot_password">Forgot Password?</string>
+    <string name="login_button">Login</string>
+    <string name="login_or">OR</string>
+    <string name="login_google">Login with Google</string>
+    <string name="login_guest">Login as Guest</string>
+    <string name="login_new_here">New here? <font color="#1455B8"><b>Register</b></font></string>
+    <string name="login_new_here_plain">New here? Register</string>
+
+    <!-- Customer Registration Screen -->
+    <string name="customer_register_title">Create Your Account</string>
+    <string name="customer_register_subtitle">Join SmartTour360 and start exploring\namazing destinations.</string>
+    <string name="full_name">Full Name</string>
+    <string name="full_name_hint">Enter your full name</string>
+    <string name="email_address_optional">Email Address (Optional)</string>
+    <string name="email_hint">Enter your email address</string>
+    <string name="password_create_hint">Create a password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="confirm_password_hint">Confirm your password</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="date_of_birth_hint">DD / MM / YYYY</string>
+    <string name="terms_conditions_agreement">I agree to the <font color="#1455B8"><b>Terms &amp; Conditions</b></font> and <font color="#1455B8"><b>Privacy Policy</b></font></string>
+    <string name="terms_conditions_agreement_plain">I agree to the Terms &amp; Conditions and Privacy Policy</string>
+    <string name="register_button">Register</string>
+    <string name="register_with_google">Register with Google</string>
+    <string name="already_have_account">Already have an account? <font color="#1455B8"><b>Login</b></font></string>
+    <string name="already_have_account_plain">Already have an account? Login</string>
+
+    <!-- Customer Home Dashboard -->
+    <string name="home_greeting_template">Hello, %1$s 👋</string>
+    <string name="home_greeting_default">Hello, Explorer 👋</string>
+    <string name="home_subtitle">Where do you want to explore today?</string>
+    <string name="search_placeholder">Search destinations, tours, activities...</string>
+    <string name="section_top_destinations">Top Destinations</string>
+    <string name="section_popular_categories">Popular Categories</string>
+    <string name="section_recommended_tours">Recommended Tours</string>
+    <string name="view_all">View All</string>
+    <string name="bestseller">Bestseller</string>
+    <string name="per_person">/ person</string>
+    <string name="coupon_title">Flat 10% OFF on your first booking!</string>
+    <string name="coupon_code_label">Use code: FIRST10</string>
+    <string name="book_now">Book Now</string>
+    <string name="explore_now">Explore Now</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_bookings">Bookings</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Validation & Auth Messages -->
+    <string name="error_full_name_empty">Please enter your full name</string>
+    <string name="error_full_name_invalid">Please enter a valid full name (letters only)</string>
+    <string name="error_mobile_empty">Please enter your mobile number</string>
+    <string name="error_mobile_invalid">Please enter a valid 10-digit mobile number</string>
+    <string name="error_email_invalid">Please enter a valid email address</string>
+    <string name="error_password_empty">Please enter your password</string>
+    <string name="error_password_length">Password must be at least 6 characters</string>
+    <string name="error_confirm_password_empty">Please confirm your password</string>
+    <string name="error_passwords_mismatch">Passwords do not match</string>
+    <string name="error_dob_empty">Please select your date of birth</string>
+    <string name="error_terms_required">Please accept the Terms &amp; Conditions to continue</string>
+    <string name="error_login_failed">Invalid mobile number or password</string>
+    <string name="error_registration_failed">Registration failed. Mobile or email may already exist.</string>
+    <string name="error_network">No internet connection. Please check your network.</string>
+    <string name="registration_success">Registration Successful! Please log in.</string>
+    <string name="login_guest_prompt">Guest Mode Active. Browse tours freely!</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_app_logo">SmartTour360 Brand Emblem</string>
+    <string name="cd_splash_background">Scenic alpine road and mountain travel landscape</string>
+    <string name="cd_login_hero_image">Scenic mountain destination with traveler</string>
+    <string name="cd_loading_spinner">Application loading progress indicator</string>
+    <string name="cd_onboarding_skip_button">Skip onboarding walkthrough</string>
+    <string name="cd_onboarding_next_button">Proceed to next onboarding screen</string>
+    <string name="cd_onboarding_page_indicator">Onboarding page indicator</string>
+    <string name="cd_onboarding_image">Onboarding illustration</string>
+    <string name="cd_role_card">Role selection card for %1$s</string>
+    <string name="cd_role_icon">%1$s role icon</string>
+    <string name="cd_role_arrow">Select %1$s role arrow</string>
+    <string name="cd_settings_icon">Settings icon</string>
+    <string name="cd_back_button">Navigate back</string>
+    <string name="cd_menu_icon">Open navigation drawer</string>
+    <string name="cd_notification_icon">Notifications bell</string>
+    <string name="cd_user_avatar">Customer profile picture</string>
+    <string name="cd_search_icon">Search destinations</string>
+    <string name="cd_filter_icon">Filter and search settings</string>
+    <string name="cd_destination_image">Destination scenic image</string>
+    <string name="cd_tour_image">Tour package scenic image</string>
+    <string name="cd_wishlist_button">Add or remove from wishlist</string>
+    <string name="cd_category_icon">%1$s category icon</string>
+    <string name="cd_name_icon">Person name icon</string>
+    <string name="cd_phone_icon">Phone icon</string>
+    <string name="cd_email_icon">Email icon</string>
+    <string name="cd_lock_icon">Lock icon</string>
+    <string name="cd_calendar_icon">Calendar date picker icon</string>
+    <string name="cd_google_logo">Google brand logo</string>
+    <string name="cd_guest_icon">Guest user icon</string>
+    <string name="cd_password_toggle">Toggle password visibility</string>
+</resources>

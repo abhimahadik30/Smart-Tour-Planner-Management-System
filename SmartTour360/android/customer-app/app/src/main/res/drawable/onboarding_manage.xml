@@ -1,0 +1,89 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="1080dp"
+    android:height="1600dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="1600">
+
+    <!-- Sky Background -->
+    <path
+        android:pathData="M 0,0 L 1080,0 L 1080,1600 L 0,1600 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="540"
+                android:startY="0"
+                android:endX="540"
+                android:endY="1600">
+                <item android:offset="0.0" android:color="#EBF5FB" />
+                <item android:offset="0.4" android:color="#AED6F1" />
+                <item android:offset="0.7" android:color="#2E86C1" />
+                <item android:offset="1.0" android:color="#0A347A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Smartphone Device Frame in Center -->
+    <path
+        android:pathData="M 320,450 C 290,450 270,470 270,500 L 270,1250 C 270,1280 290,1300 320,1300 L 760,1300 C 790,1300 810,1280 810,1250 L 810,500 C 810,470 790,450 760,450 Z"
+        android:fillColor="#1D2939" />
+
+    <!-- Phone Screen Display -->
+    <path
+        android:pathData="M 290,520 L 790,520 L 790,1230 L 290,1230 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Card 1: Booking Confirmed -->
+    <path
+        android:pathData="M 320,560 L 760,560 L 760,720 L 320,720 Z"
+        android:fillColor="#F0F9FF" />
+    <path
+        android:pathData="M 350,600 C 335,600 335,680 350,680 C 365,680 365,600 350,600 Z"
+        android:fillColor="#008C95" />
+    <path
+        android:pathData="M 390,620 L 720,620"
+        android:strokeColor="#1455B8"
+        android:strokeWidth="12"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 390,660 L 620,660"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="8"
+        android:strokeLineCap="round" />
+
+    <!-- Card 2: Tour Guide Check-in -->
+    <path
+        android:pathData="M 320,760 L 760,760 L 760,920 L 320,920 Z"
+        android:fillColor="#FEF7EE" />
+    <path
+        android:pathData="M 350,800 C 335,800 335,880 350,880 C 365,880 365,800 350,800 Z"
+        android:fillColor="#F5A623" />
+    <path
+        android:pathData="M 390,820 L 680,820"
+        android:strokeColor="#0A347A"
+        android:strokeWidth="12"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 390,860 L 580,860"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="8"
+        android:strokeLineCap="round" />
+
+    <!-- Card 3: Live Vehicle Tracking -->
+    <path
+        android:pathData="M 320,960 L 760,960 L 760,1120 L 320,1120 Z"
+        android:fillColor="#F0FDF4" />
+    <path
+        android:pathData="M 350,1000 C 335,1000 335,1080 350,1080 C 365,1080 365,1000 350,1000 Z"
+        android:fillColor="#16A34A" />
+    <path
+        android:pathData="M 390,1020 L 700,1020"
+        android:strokeColor="#15803D"
+        android:strokeWidth="12"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M 390,1060 L 540,1060"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="8"
+        android:strokeLineCap="round" />
+</vector>

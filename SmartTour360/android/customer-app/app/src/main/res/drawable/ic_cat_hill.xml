@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Hill Stations / Mountain Peaks Icon -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M14,6l-3.75,5 2.85,3.8L11.5,16 6,21h16l-8,-15zm-8,8l2.5,-3.33L11.75,15 10.15,16.8 6,14z" />
+</vector>
